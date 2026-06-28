@@ -1,0 +1,44 @@
+#Sistema de Gestión de Gastos
+
+#Variable que almacena el total de los ingresos
+total_ingresos = 0
+#Variable que almacena el total de los gastos
+total_gastos = 0
+#Variable que alamacena el balance actual
+balance = 0
+#Variable que almacena la opcion seleccionada por el usuario
+opcion = 0
+
+print("SISTEMA INTELIGENTE DE GESTIÓN DE FINANZAS PERSONALES")
+#Ciclo principal del programa
+while opcion != 4:
+    #Mostrar el menú al usario
+    print("\n===== MENÚ =====")
+    print("1. Registrar ingresos")
+    print("2. Registrar gastos")
+    print("3. Ver balance")
+    print("4. Salir")
+#Solicitar la opcion al usuario
+    opcion = int(input("Ingrese una opción: "))
+#Registrar un ingreso
+    if opcion == 1:
+        ingreso = float(input("Ingrese el ingreso: "))
+        total_ingresos = total_ingresos + ingreso
+        print("Ingreso registrado correctamente")
+        print("Total de ingresos:", total_ingresos)
+#Registrar un gasto
+    elif opcion == 2:
+        gasto = float(input("Ingrese el gasto: "))
+        total_gastos = total_gastos + gasto
+        print("Gasto registrado correctamente")
+        print("Total de gastos:", total_gastos)
+#Mostrar el balance actual
+    elif opcion == 3:
+        balance = total_ingresos - total_gastos
+        print("Balance actual:", balance)
+#Finalizar el programa
+    elif opcion == 4:
+        print("Gracias por usar el sistema. Programa finalizado.")
+#Validar opciones incorrectas
+    else:
+        print("Opción inválida. Intente nuevamente.")
